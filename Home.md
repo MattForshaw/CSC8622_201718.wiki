@@ -1,0 +1,1 @@
+Welcome to the CSC8622 wiki for 2017/18!
